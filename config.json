@@ -1,0 +1,19 @@
+{
+  "telegram": {
+    "botToken": "YOUR_BOT_TOKEN_HERE",
+    "adminIds": [123456789],
+    "allowedUserIds": [123456789]
+  },
+  "pterodactyl": {
+    "panelUrl": "https://panel.example.com",
+    "apiKey": "YOUR_API_KEY_HERE",
+    "userApiKey": "YOUR_USER_API_KEY_HERE"
+  },
+  "settings": {
+    "autoRefreshConsole": true,
+    "consoleRefreshInterval": 5000,
+    "maxFileSize": 100,
+    "allowedMimeTypes": ["*"],
+    "logLevel": "info"
+  }
+}
